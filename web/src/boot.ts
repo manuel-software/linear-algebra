@@ -202,7 +202,7 @@ function arrow(g: CanvasRenderingContext2D, from: readonly number[], to: readonl
   g.strokeStyle = g.fillStyle = color; g.lineWidth = 3;
   line(g, from, to);
   g.beginPath(); g.arc(to[0], to[1], 9, 0, Math.PI * 2); g.fill();
-  g.fillStyle = "#fff"; g.font = "600 12px sans-serif"; g.textAlign = "center"; g.fillText(label, to[0], to[1] + 4);
+  g.fillStyle = getComputedStyle(document.documentElement).getPropertyValue("--background").trim(); g.font = "600 12px sans-serif"; g.textAlign = "center"; g.fillText(label, to[0], to[1] + 4);
   g.lineWidth = 1;
 }
 
